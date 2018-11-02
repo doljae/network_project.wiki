@@ -29,9 +29,18 @@ Role : Database development (DB & Sorting Algorithm)
 
 * November 1st week : Planning specific concept, GUI, operation plan
 * November 2nd week : Foundation process and Configure storage and network language
-* November 3rd week : \tdd
-
-* November 4th week : 
+* November 3rd week :<p> 
+- Server : Multi-connection configure chat algorithm <br>
+- Client : Login, select food, chat, configure selection<br>
+- Design/Connection : Adapt network protocol and check connection<br>
+- Database : DB construction(food category, user ID)
+</p>
+* November 4th week : <p> 
+- Server : Design Winning-Streak and Rock-Paper-Scissors algorithm<br>
+- Client : Add interface(volume control, data output)<br>
+- Design/Connection : Client, interface design reconstruction, add BGM <br>
+- Database : DB construction (specific foods near Gachon Univ. by category)
+</p>
 
 * December 1st week : Debugging
 * December 2nd week : Final presentation
