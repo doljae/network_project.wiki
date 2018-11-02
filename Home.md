@@ -27,11 +27,12 @@ Role : Database development (DB & Sorting Algorithm)
 * October 4th week : Mid-term test
 * October 5th week : 5-minute-meeting with T.A.
 
-* November 1st week : 
-* November 2nd week :
-* November 3rd week :
-* November 4th week :
+* November 1st week : Planning specific concept, GUI, operation plan
+* November 2nd week : Foundation process and Configure storage and network language
+* November 3rd week : \tdd
 
-* December 1st week : 
+* November 4th week : 
+
+* December 1st week : Debugging
 * December 2nd week : Final presentation
 
