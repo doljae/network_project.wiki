@@ -46,3 +46,9 @@ Role : Database development (DB & Sorting Algorithm)
 * December 1st week : Debugging
 * December 2nd week : Final presentation
 
+### 5. How to use
+* 1. Run 'Server.class' in 'project_multi' project folder.
+* 2. Run 'Client.class' in 'project_multi' project folder(Maximum 4 users).
+** You must change IP address to server's IP address in 'Client_Frame.class'.
+* 3. Enjoy it.
+
